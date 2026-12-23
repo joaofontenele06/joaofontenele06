@@ -4,13 +4,13 @@ Desenvolvo projetos web e exploro soluções práticas com HTML, CSS e JavaScrip
 
 ## Projeto em destaque
 
-### [💚 FitLife](https://github.com/joaofontenele06/Fitlife)
+### [🌱 ColheAí](https://github.com/EstevesArtur/gs-colheai-front-end)
 
-Uma aplicação web com ferramentas para calcular IMC e taxa metabólica basal (TMB) e acompanhar a hidratação diária.
+Projeto desenvolvido em equipe para aproximar a agricultura familiar da alimentação escolar, conectando agricultores às chamadas públicas e ajudando gestores a acompanhar as metas do PNAE.
 
-- **Tecnologias:** HTML, CSS e JavaScript, sem frameworks.
-- **Práticas:** manipulação do DOM, validação de formulários, layouts com Grid e Flexbox e organização de múltiplas páginas.
-- **Como conhecer:** acesse o [repositório do FitLife](https://github.com/joaofontenele06/Fitlife) para consultar o código e as instruções de execução.
+- **Minha participação:** contribuí para o desenvolvimento do projeto em equipe.
+- **Tecnologias:** React, TypeScript, Vite e Tailwind CSS; integração com API Java.
+- [Conheça a aplicação](https://gs-colheai-front-end.vercel.app/) · [Veja o código](https://github.com/EstevesArtur/gs-colheai-front-end)
 
 ## Tecnologias
 
