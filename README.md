@@ -15,3 +15,7 @@ Uma aplicação web com ferramentas para calcular IMC e taxa metabólica basal (
 ## Tecnologias
 
 `HTML` · `CSS` · `JavaScript` · `Git` · `GitHub`
+
+## Contato
+
+[LinkedIn — João Fontenele](https://www.linkedin.com/in/jo%C3%A3ofontenele/) · [E-mail profissional](mailto:joao.fontenele109@gmail.com)
